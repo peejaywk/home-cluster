@@ -4,4 +4,4 @@ helm = "latest"
 sops = "latest"
 
 [env]
-KUBECONFIG = "/workspaces/home-cluster/kubeconfig"
+KUBECONFIG = "/workspaces/home-cluster/kubeconfig:/workspaces/home-cluster/kubeconfig-staging"
