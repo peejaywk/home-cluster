@@ -1,5 +1,6 @@
 [tools]
 age = "latest"
+flux2 = "2.10.2"
 helm = "latest"
 sops = "latest"
 
