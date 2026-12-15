@@ -9,7 +9,7 @@ The cluster runs on [K3s](https://k3s.io/), a lightweight Kubernetes distributio
 - **Experimentation:** Safe environment for testing new tools and learning
 
 ## Architecture
-### Staging Cluster
+### Production Cluster
 - **Hardware:** HP EliteDesk 800 G2
 - **OS:** Ubuntu Server
 - **CPU:** Intel i5-6500T
